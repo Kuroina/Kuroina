@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="KUROINA">
+![Uploading KUROINA-Systems-for-the-Unknown-1600x500.png…]()
 
 <sub>INDEPENDENT SYSTEMS — EST. 2026</sub>
 
