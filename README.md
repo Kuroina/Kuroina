@@ -1,37 +1,16 @@
-<div align="center">
+<img src="./banner.webp" width="100%" alt="kuroina">
 
-![Uploading KUROINA-Systems-for-the-Unknown-1600x500.png…]()
+hey, i'm mal.
 
-<sub>INDEPENDENT SYSTEMS — EST. 2026</sub>
+i like building things, figuring out how they work,
+and watching films in between.
 
-</div>
+currently working on [NEIN](https://github.com/Kuroina/NEIN),
+an open-source project for more reliable AI workflows.
 
-<br>
-
-### 001 / INDEX
-
-Somewhere between logic and imagination.
-
-Exploring intelligence, systems, and the unknown.
-
-<br>
-
-### 002 / SELECTED WORK
-
-**[NEIN ↗](https://github.com/Kuroina/NEIN)**
-
-Open-source infrastructure for reusable AI workflows.
-
-`LOCAL-FIRST` `OPEN SOURCE` `AI SYSTEMS`
-
-<br>
-
-### 003 / FIELD NOTES
-
-Intelligence · Knowledge · Human–machine interaction
-
-<br>
+outside of that, i'm into sci-fi, photography,
+music, and the occasional rabbit hole.
 
 ---
 
-<sub>KUROINA / ARCHIVE 001</sub>
+<sub>see you out there.</sub>
