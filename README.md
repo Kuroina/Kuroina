@@ -1,25 +1,37 @@
 <div align="center">
 
-# K U R O I N A
+<img src="./banner.png" width="100%" alt="KUROINA">
 
-*systems for the unknown.*
-
-<sub>INDEPENDENT — EXPERIMENTAL — OPEN SOURCE</sub>
+<sub>INDEPENDENT SYSTEMS — EST. 2026</sub>
 
 </div>
 
----
+<br>
 
-### 001 / CURRENT WORK
+### 001 / INDEX
+
+Somewhere between logic and imagination.
+
+Exploring intelligence, systems, and the unknown.
+
+<br>
+
+### 002 / SELECTED WORK
 
 **[NEIN ↗](https://github.com/Kuroina/NEIN)**
 
-An open-source, local-first system for reusable AI workflows.
+Open-source infrastructure for reusable AI workflows.
 
-### 002 / EXPLORATIONS
+`LOCAL-FIRST` `OPEN SOURCE` `AI SYSTEMS`
 
-Intelligence, knowledge systems, and the unknown.
+<br>
+
+### 003 / FIELD NOTES
+
+Intelligence · Knowledge · Human–machine interaction
+
+<br>
 
 ---
 
-<sub>KUROINA © 2026 — ARCHIVE 001</sub>
+<sub>KUROINA / ARCHIVE 001</sub>
