@@ -1,23 +1,19 @@
-<img src="./banner.webp" width="100%" alt="Kuroina">
+<img src="./banner.webp" width="100%" alt="kuroina">
 
-### hey, i'm mal.
+### hello, internet.
 
-i like making things and figuring out how they work.
+interested in technology, cinema, design,
+and things that don't quite exist yet.
 
-currently building [NEIN](https://github.com/Kuroina/NEIN),
-an open-source project exploring more reliable AI workflows.
+#### currently building
 
-outside of github, it's usually films, music,
-photography, and the occasional game.
+[NEIN](https://github.com/Kuroina/NEIN) —
+an open-source project for reliable AI workflows.
 
-<br>
+#### other interests
 
-**some favourites**
-
-film — dune, star wars, the secret life of walter mitty  
-music — frank ocean, malcolm todd, wave to earth  
-interests — design, sci-fi, open source
+science fiction / visual culture / open source
 
 ---
 
-<sub>always curious.</sub>
+<sub>to be continued.</sub>
