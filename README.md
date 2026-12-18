@@ -17,3 +17,8 @@ science fiction / visual culture / open source
 ---
 
 <sub>to be continued.</sub>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kuroina&show_icons=true&theme=transparent&hide_border=true" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kuroina&layout=compact&theme=transparent&hide_border=true" />
+</p>
